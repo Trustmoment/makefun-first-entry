@@ -1,5 +1,9 @@
 # Starlight Cartographer
 
+[![make.fun bounty](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/Trustmoment/makefun-first-entry/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/Trustmoment/makefun-first-entry/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 A complete, original space exploration game for the make.fun bounty “Make the best space exploration game”.
 
 Pilot a small survey ship across a hand-charted star map. Reach planets and derelict sites, hold a scan long enough to chart them, collect fuel shards, and keep the hull intact while asteroids drift through the sector. The expedition log records every discovery, and the survey is complete when four sites have been charted.
